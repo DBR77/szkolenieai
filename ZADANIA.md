@@ -45,7 +45,7 @@ Znajdź, gdzie w tym projekcie ustawiany jest port serwera, i powiedz, jak go zm
 **Zlecenie 1 (skopiuj):**
 
 ```text
-W funkcji sumaFaktury w src/invoices/service.js jest błąd: suma nie uwzględnia liczby sztuk na pozycji. Najpierw napisz test, który ten błąd odtwarza. Uruchom go i pokaż mi wynik. Nie naprawiaj jeszcze kodu.
+W funkcji sumaFaktury jest błąd: suma nie uwzględnia liczby sztuk na pozycji. Najpierw napisz test, który ten błąd odtwarza. Uruchom go i pokaż mi wynik. Nie naprawiaj jeszcze kodu.
 ```
 
 **Zlecenie 2 (skopiuj):**

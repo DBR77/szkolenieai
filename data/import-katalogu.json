@@ -1,0 +1,1602 @@
+[
+  {
+    "kod": "IMP-0001",
+    "nazwa": "Kalendarz drewniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 163.78,
+    "dostawca": "Hurtownia B",
+    "naStanie": 840
+  },
+  {
+    "kod": "IMP-0002",
+    "nazwa": "Segregator bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 146.95,
+    "dostawca": "Hurtownia D",
+    "naStanie": 38
+  },
+  {
+    "kod": "IMP-0003",
+    "nazwa": "Notes lniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 20.25,
+    "dostawca": "Hurtownia B",
+    "naStanie": 564
+  },
+  {
+    "kod": "IMP-0004",
+    "nazwa": "Organizer ceramiczny",
+    "kategoria": "prezenty",
+    "cenaNetto": 33.58,
+    "dostawca": "Hurtownia D",
+    "naStanie": 645
+  },
+  {
+    "kod": "IMP-0005",
+    "nazwa": "Zeszyt ceramiczny",
+    "kategoria": "prezenty",
+    "cenaNetto": 147.63,
+    "dostawca": "Hurtownia A",
+    "naStanie": 226
+  },
+  {
+    "kod": "IMP-0006",
+    "nazwa": "Kubek podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 74.53,
+    "dostawca": "Hurtownia C",
+    "naStanie": 553
+  },
+  {
+    "kod": "IMP-0007",
+    "nazwa": "Notes biurowy",
+    "kategoria": "podróż",
+    "cenaNetto": 141.38,
+    "dostawca": "Hurtownia C",
+    "naStanie": 105
+  },
+  {
+    "kod": "IMP-0008",
+    "nazwa": "Zeszyt biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 94.98,
+    "dostawca": "Hurtownia B",
+    "naStanie": 577
+  },
+  {
+    "kod": "IMP-0009",
+    "nazwa": "Kubek biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 125.61,
+    "dostawca": "Hurtownia G",
+    "naStanie": 795
+  },
+  {
+    "kod": "IMP-0010",
+    "nazwa": "Kalendarz składany",
+    "kategoria": "prezenty",
+    "cenaNetto": 231.09,
+    "dostawca": "Hurtownia F",
+    "naStanie": 306
+  },
+  {
+    "kod": "IMP-0011",
+    "nazwa": "Plecak drewniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 23.22,
+    "dostawca": "Hurtownia E",
+    "naStanie": 537
+  },
+  {
+    "kod": "IMP-0012",
+    "nazwa": "Piórnik skórzany",
+    "kategoria": "szkoła",
+    "cenaNetto": 74.12,
+    "dostawca": "Hurtownia B",
+    "naStanie": 120
+  },
+  {
+    "kod": "IMP-0013",
+    "nazwa": "Segregator lniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 190.01,
+    "dostawca": "Hurtownia C",
+    "naStanie": 500
+  },
+  {
+    "kod": "IMP-0014",
+    "nazwa": "Organizer ceramiczny",
+    "kategoria": "biuro",
+    "cenaNetto": 191.85,
+    "dostawca": "Hurtownia F",
+    "naStanie": 348
+  },
+  {
+    "kod": "IMP-0015",
+    "nazwa": "Kalendarz biurowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 146.23,
+    "dostawca": "Hurtownia H",
+    "naStanie": 70
+  },
+  {
+    "kod": "IMP-0016",
+    "nazwa": "Notes metalowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 175.17,
+    "dostawca": "Hurtownia B",
+    "naStanie": 62
+  },
+  {
+    "kod": "IMP-0017",
+    "nazwa": "Termos biurowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 73.3,
+    "dostawca": "Hurtownia G",
+    "naStanie": 684
+  },
+  {
+    "kod": "IMP-0018",
+    "nazwa": "Kalendarz ceramiczny",
+    "kategoria": "szkoła",
+    "cenaNetto": 90.8,
+    "dostawca": "Hurtownia B",
+    "naStanie": 505
+  },
+  {
+    "kod": "IMP-0019",
+    "nazwa": "Kubek szklany",
+    "kategoria": "podróż",
+    "cenaNetto": 34.95,
+    "dostawca": "Hurtownia D",
+    "naStanie": 407
+  },
+  {
+    "kod": "IMP-0020",
+    "nazwa": "Organizer składany",
+    "kategoria": "biuro",
+    "cenaNetto": 44.09,
+    "dostawca": "Hurtownia G",
+    "naStanie": 562
+  },
+  {
+    "kod": "IMP-0021",
+    "nazwa": "Termos drewniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 216.4,
+    "dostawca": "Hurtownia E",
+    "naStanie": 723
+  },
+  {
+    "kod": "IMP-0022",
+    "nazwa": "Organizer skórzany",
+    "kategoria": "szkoła",
+    "cenaNetto": 239.56,
+    "dostawca": "Hurtownia C",
+    "naStanie": 84
+  },
+  {
+    "kod": "IMP-0023",
+    "nazwa": "Długopis drewniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 165.65,
+    "dostawca": "Hurtownia A",
+    "naStanie": 496
+  },
+  {
+    "kod": "IMP-0024",
+    "nazwa": "Zeszyt drewniany",
+    "kategoria": "podróż",
+    "cenaNetto": 72.64,
+    "dostawca": "Hurtownia C",
+    "naStanie": 429
+  },
+  {
+    "kod": "IMP-0025",
+    "nazwa": "Segregator skórzany",
+    "kategoria": "prezenty",
+    "cenaNetto": 142.89,
+    "dostawca": "Hurtownia C",
+    "naStanie": 707
+  },
+  {
+    "kod": "IMP-0026",
+    "nazwa": "Segregator biurowy",
+    "kategoria": "biuro",
+    "cenaNetto": 115.79,
+    "dostawca": "Hurtownia G",
+    "naStanie": 407
+  },
+  {
+    "kod": "IMP-0027",
+    "nazwa": "Organizer lniany",
+    "kategoria": "biuro",
+    "cenaNetto": 121.94,
+    "dostawca": "Hurtownia G",
+    "naStanie": 63
+  },
+  {
+    "kod": "IMP-0028",
+    "nazwa": "Plecak bawełniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 111.83,
+    "dostawca": "Hurtownia B",
+    "naStanie": 348
+  },
+  {
+    "kod": "IMP-0029",
+    "nazwa": "Zeszyt ceramiczny",
+    "kategoria": "biuro",
+    "cenaNetto": 3.06,
+    "dostawca": "Hurtownia C",
+    "naStanie": 549
+  },
+  {
+    "kod": "IMP-0030",
+    "nazwa": "Notes skórzany",
+    "kategoria": "prezenty",
+    "cenaNetto": 9.3,
+    "dostawca": "Hurtownia D",
+    "naStanie": 628
+  },
+  {
+    "kod": "IMP-0031",
+    "nazwa": "Organizer drewniany",
+    "kategoria": "podróż",
+    "cenaNetto": 239.0,
+    "dostawca": "Hurtownia F",
+    "naStanie": 485
+  },
+  {
+    "kod": "IMP-0032",
+    "nazwa": "Notes bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 248.3,
+    "dostawca": "Hurtownia H",
+    "naStanie": 491
+  },
+  {
+    "kod": "IMP-0033",
+    "nazwa": "Piórnik metalowy",
+    "kategoria": "biuro",
+    "cenaNetto": 38.6,
+    "dostawca": "Hurtownia F",
+    "naStanie": 758
+  },
+  {
+    "kod": "IMP-0034",
+    "nazwa": "Termos składany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 130.53,
+    "dostawca": "Hurtownia D",
+    "naStanie": 540
+  },
+  {
+    "kod": "IMP-0035",
+    "nazwa": "Kalendarz drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 228.79,
+    "dostawca": "Hurtownia E",
+    "naStanie": 658
+  },
+  {
+    "kod": "IMP-0036",
+    "nazwa": "Notes metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 93.57,
+    "dostawca": "Hurtownia C",
+    "naStanie": 364
+  },
+  {
+    "kod": "IMP-0037",
+    "nazwa": "Plecak podróżny",
+    "kategoria": "prezenty",
+    "cenaNetto": 195.43,
+    "dostawca": "Hurtownia F",
+    "naStanie": 651
+  },
+  {
+    "kod": "IMP-0038",
+    "nazwa": "Plecak biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 202.1,
+    "dostawca": "Hurtownia G",
+    "naStanie": 757
+  },
+  {
+    "kod": "IMP-0039",
+    "nazwa": "Plecak szklany",
+    "kategoria": "prezenty",
+    "cenaNetto": 124.72,
+    "dostawca": "Hurtownia A",
+    "naStanie": 28
+  },
+  {
+    "kod": "IMP-0040",
+    "nazwa": "Termos składany",
+    "kategoria": "podróż",
+    "cenaNetto": 50.83,
+    "dostawca": "Hurtownia F",
+    "naStanie": 457
+  },
+  {
+    "kod": "IMP-0041",
+    "nazwa": "Kalendarz skórzany",
+    "kategoria": "biuro",
+    "cenaNetto": 57.45,
+    "dostawca": "Hurtownia D",
+    "naStanie": 481
+  },
+  {
+    "kod": "IMP-0042",
+    "nazwa": "Plecak skórzany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 122.22,
+    "dostawca": "Hurtownia A",
+    "naStanie": 490
+  },
+  {
+    "kod": "IMP-0043",
+    "nazwa": "Kalendarz bawełniany",
+    "kategoria": "biuro",
+    "cenaNetto": 227.71,
+    "dostawca": "Hurtownia D",
+    "naStanie": 489
+  },
+  {
+    "kod": "IMP-0044",
+    "nazwa": "Długopis lniany",
+    "kategoria": "podróż",
+    "cenaNetto": 24.43,
+    "dostawca": "Hurtownia G",
+    "naStanie": 474
+  },
+  {
+    "kod": "IMP-0045",
+    "nazwa": "Organizer bawełniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 44.99,
+    "dostawca": "Hurtownia C",
+    "naStanie": 28
+  },
+  {
+    "kod": "IMP-0046",
+    "nazwa": "Długopis biurowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 202.21,
+    "dostawca": "Hurtownia C",
+    "naStanie": 626
+  },
+  {
+    "kod": "IMP-0047",
+    "nazwa": "Zeszyt składany",
+    "kategoria": "podróż",
+    "cenaNetto": 41.51,
+    "dostawca": "Hurtownia C",
+    "naStanie": 21
+  },
+  {
+    "kod": "IMP-0048",
+    "nazwa": "Kubek bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 188.13,
+    "dostawca": "Hurtownia C",
+    "naStanie": 444
+  },
+  {
+    "kod": "IMP-0049",
+    "nazwa": "Plecak szklany",
+    "kategoria": "biuro",
+    "cenaNetto": 65.2,
+    "dostawca": "Hurtownia E",
+    "naStanie": 513
+  },
+  {
+    "kod": "IMP-0050",
+    "nazwa": "Plecak biurowy",
+    "kategoria": "podróż",
+    "cenaNetto": 67.06,
+    "dostawca": "Hurtownia G",
+    "naStanie": 854
+  },
+  {
+    "kod": "IMP-0051",
+    "nazwa": "Długopis ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 224.73,
+    "dostawca": "Hurtownia G",
+    "naStanie": 846
+  },
+  {
+    "kod": "IMP-0052",
+    "nazwa": "Segregator drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 40.5,
+    "dostawca": "Hurtownia A",
+    "naStanie": 893
+  },
+  {
+    "kod": "IMP-0053",
+    "nazwa": "Piórnik drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 3.97,
+    "dostawca": "Hurtownia C",
+    "naStanie": 176
+  },
+  {
+    "kod": "IMP-0054",
+    "nazwa": "Długopis składany",
+    "kategoria": "prezenty",
+    "cenaNetto": 182.12,
+    "dostawca": "Hurtownia A",
+    "naStanie": 333
+  },
+  {
+    "kod": "IMP-0055",
+    "nazwa": "Segregator podróżny",
+    "kategoria": "prezenty",
+    "cenaNetto": 122.17,
+    "dostawca": "Hurtownia B",
+    "naStanie": 573
+  },
+  {
+    "kod": "IMP-0056",
+    "nazwa": "Kubek szklany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 71.4,
+    "dostawca": "Hurtownia B",
+    "naStanie": 519
+  },
+  {
+    "kod": "IMP-0057",
+    "nazwa": "Piórnik podróżny",
+    "kategoria": "biuro",
+    "cenaNetto": 190.72,
+    "dostawca": "Hurtownia B",
+    "naStanie": 453
+  },
+  {
+    "kod": "IMP-0058",
+    "nazwa": "Kalendarz biurowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 152.72,
+    "dostawca": "Hurtownia D",
+    "naStanie": 709
+  },
+  {
+    "kod": "IMP-0059",
+    "nazwa": "Termos składany",
+    "kategoria": "prezenty",
+    "cenaNetto": 134.72,
+    "dostawca": "Hurtownia H",
+    "naStanie": 519
+  },
+  {
+    "kod": "IMP-0060",
+    "nazwa": "Plecak podróżny",
+    "kategoria": "podróż",
+    "cenaNetto": 230.93,
+    "dostawca": "Hurtownia D",
+    "naStanie": 860
+  },
+  {
+    "kod": "IMP-0061",
+    "nazwa": "Piórnik drewniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 33.04,
+    "dostawca": "Hurtownia H",
+    "naStanie": 323
+  },
+  {
+    "kod": "IMP-0062",
+    "nazwa": "Notes szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 21.06,
+    "dostawca": "Hurtownia E",
+    "naStanie": 802
+  },
+  {
+    "kod": "IMP-0063",
+    "nazwa": "Notes drewniany",
+    "kategoria": "podróż",
+    "cenaNetto": 38.32,
+    "dostawca": "Hurtownia C",
+    "naStanie": 478
+  },
+  {
+    "kod": "IMP-0064",
+    "nazwa": "Plecak bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 221.58,
+    "dostawca": "Hurtownia C",
+    "naStanie": 683
+  },
+  {
+    "kod": "IMP-0065",
+    "nazwa": "Plecak drewniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 248.54,
+    "dostawca": "Hurtownia G",
+    "naStanie": 347
+  },
+  {
+    "kod": "IMP-0066",
+    "nazwa": "Organizer szklany",
+    "kategoria": "podróż",
+    "cenaNetto": 81.68,
+    "dostawca": "Hurtownia F",
+    "naStanie": 19
+  },
+  {
+    "kod": "IMP-0067",
+    "nazwa": "Kalendarz podróżny",
+    "kategoria": "szkoła",
+    "cenaNetto": 111.79,
+    "dostawca": "Hurtownia A",
+    "naStanie": 393
+  },
+  {
+    "kod": "IMP-0068",
+    "nazwa": "Kalendarz podróżny",
+    "kategoria": "prezenty",
+    "cenaNetto": 75.98,
+    "dostawca": "Hurtownia B",
+    "naStanie": 115
+  },
+  {
+    "kod": "IMP-0069",
+    "nazwa": "Plecak bawełniany",
+    "kategoria": "biuro",
+    "cenaNetto": 68.59,
+    "dostawca": "Hurtownia A",
+    "naStanie": 797
+  },
+  {
+    "kod": "IMP-0070",
+    "nazwa": "Długopis metalowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 205.48,
+    "dostawca": "Hurtownia E",
+    "naStanie": 415
+  },
+  {
+    "kod": "IMP-0071",
+    "nazwa": "Długopis podróżny",
+    "kategoria": "prezenty",
+    "cenaNetto": 143.94,
+    "dostawca": "Hurtownia F",
+    "naStanie": 91
+  },
+  {
+    "kod": "IMP-0072",
+    "nazwa": "Termos ceramiczny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 108.05,
+    "dostawca": "Hurtownia B",
+    "naStanie": 275
+  },
+  {
+    "kod": "IMP-0073",
+    "nazwa": "Kubek bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 23.68,
+    "dostawca": "Hurtownia D",
+    "naStanie": 68
+  },
+  {
+    "kod": "IMP-0074",
+    "nazwa": "Termos bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 5.85,
+    "dostawca": "Hurtownia G",
+    "naStanie": 274
+  },
+  {
+    "kod": "IMP-0075",
+    "nazwa": "Zeszyt drewniany",
+    "kategoria": "biuro",
+    "cenaNetto": 133.15,
+    "dostawca": "Hurtownia D",
+    "naStanie": 112
+  },
+  {
+    "kod": "IMP-0076",
+    "nazwa": "Długopis metalowy",
+    "kategoria": "biuro",
+    "cenaNetto": 47.74,
+    "dostawca": "Hurtownia E",
+    "naStanie": 643
+  },
+  {
+    "kod": "IMP-0077",
+    "nazwa": "Termos podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 74.62,
+    "dostawca": "Hurtownia C",
+    "naStanie": 277
+  },
+  {
+    "kod": "IMP-0078",
+    "nazwa": "Kalendarz ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 12.13,
+    "dostawca": "Hurtownia A",
+    "naStanie": 750
+  },
+  {
+    "kod": "IMP-0079",
+    "nazwa": "Segregator podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 130.02,
+    "dostawca": "Hurtownia D",
+    "naStanie": 457
+  },
+  {
+    "kod": "IMP-0080",
+    "nazwa": "Notes lniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 137.84,
+    "dostawca": "Hurtownia G",
+    "naStanie": 518
+  },
+  {
+    "kod": "IMP-0081",
+    "nazwa": "Termos szklany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 87.65,
+    "dostawca": "Hurtownia C",
+    "naStanie": 414
+  },
+  {
+    "kod": "IMP-0082",
+    "nazwa": "Kalendarz ceramiczny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 6.52,
+    "dostawca": "Hurtownia E",
+    "naStanie": 441
+  },
+  {
+    "kod": "IMP-0083",
+    "nazwa": "Długopis ceramiczny",
+    "kategoria": "biuro",
+    "cenaNetto": 167.31,
+    "dostawca": "Hurtownia G",
+    "naStanie": 891
+  },
+  {
+    "kod": "IMP-0084",
+    "nazwa": "Segregator metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 62.83,
+    "dostawca": "Hurtownia E",
+    "naStanie": 46
+  },
+  {
+    "kod": "IMP-0085",
+    "nazwa": "Piórnik drewniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 69.45,
+    "dostawca": "Hurtownia A",
+    "naStanie": 269
+  },
+  {
+    "kod": "IMP-0086",
+    "nazwa": "Kalendarz skórzany",
+    "kategoria": "prezenty",
+    "cenaNetto": 82.91,
+    "dostawca": "Hurtownia A",
+    "naStanie": 316
+  },
+  {
+    "kod": "IMP-0087",
+    "nazwa": "Plecak skórzany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 3.26,
+    "dostawca": "Hurtownia G",
+    "naStanie": 85
+  },
+  {
+    "kod": "IMP-0088",
+    "nazwa": "Piórnik metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 165.04,
+    "dostawca": "Hurtownia D",
+    "naStanie": 516
+  },
+  {
+    "kod": "IMP-0089",
+    "nazwa": "Kubek bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 204.81,
+    "dostawca": "Hurtownia C",
+    "naStanie": 409
+  },
+  {
+    "kod": "IMP-0090",
+    "nazwa": "Zeszyt ceramiczny",
+    "kategoria": "szkoła",
+    "cenaNetto": 8.56,
+    "dostawca": "Hurtownia E",
+    "naStanie": 644
+  },
+  {
+    "kod": "IMP-0091",
+    "nazwa": "Plecak bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 239.54,
+    "dostawca": "Hurtownia C",
+    "naStanie": 673
+  },
+  {
+    "kod": "IMP-0092",
+    "nazwa": "Zeszyt lniany",
+    "kategoria": "podróż",
+    "cenaNetto": 181.01,
+    "dostawca": "Hurtownia H",
+    "naStanie": 153
+  },
+  {
+    "kod": "IMP-0093",
+    "nazwa": "Termos biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 13.82,
+    "dostawca": "Hurtownia G",
+    "naStanie": 751
+  },
+  {
+    "kod": "IMP-0094",
+    "nazwa": "Segregator drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 188.96,
+    "dostawca": "Hurtownia A",
+    "naStanie": 846
+  },
+  {
+    "kod": "IMP-0095",
+    "nazwa": "Zeszyt szklany",
+    "kategoria": "biuro",
+    "cenaNetto": 10.7,
+    "dostawca": "Hurtownia C",
+    "naStanie": 652
+  },
+  {
+    "kod": "IMP-0096",
+    "nazwa": "Kalendarz bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 209.45,
+    "dostawca": "Hurtownia A",
+    "naStanie": 642
+  },
+  {
+    "kod": "IMP-0097",
+    "nazwa": "Kubek podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 123.86,
+    "dostawca": "Hurtownia A",
+    "naStanie": 467
+  },
+  {
+    "kod": "IMP-0098",
+    "nazwa": "Notes podróżny",
+    "kategoria": "prezenty",
+    "cenaNetto": 25.71,
+    "dostawca": "Hurtownia B",
+    "naStanie": 763
+  },
+  {
+    "kod": "IMP-0099",
+    "nazwa": "Piórnik metalowy",
+    "kategoria": "biuro",
+    "cenaNetto": 212.0,
+    "dostawca": "Hurtownia D",
+    "naStanie": 746
+  },
+  {
+    "kod": "IMP-0100",
+    "nazwa": "Plecak szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 125.01,
+    "dostawca": "Hurtownia G",
+    "naStanie": 78
+  },
+  {
+    "kod": "IMP-0101",
+    "nazwa": "Piórnik metalowy",
+    "kategoria": "biuro",
+    "cenaNetto": 155.39,
+    "dostawca": "Hurtownia D",
+    "naStanie": 79
+  },
+  {
+    "kod": "IMP-0102",
+    "nazwa": "Zeszyt drewniany",
+    "kategoria": "podróż",
+    "cenaNetto": 65.72,
+    "dostawca": "Hurtownia E",
+    "naStanie": 636
+  },
+  {
+    "kod": "IMP-0103",
+    "nazwa": "Zeszyt drewniany",
+    "kategoria": "biuro",
+    "cenaNetto": 122.16,
+    "dostawca": "Hurtownia H",
+    "naStanie": 275
+  },
+  {
+    "kod": "IMP-0104",
+    "nazwa": "Notes szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 74.84,
+    "dostawca": "Hurtownia E",
+    "naStanie": 475
+  },
+  {
+    "kod": "IMP-0105",
+    "nazwa": "Piórnik składany",
+    "kategoria": "biuro",
+    "cenaNetto": 248.35,
+    "dostawca": "Hurtownia D",
+    "naStanie": 319
+  },
+  {
+    "kod": "IMP-0106",
+    "nazwa": "Notes składany",
+    "kategoria": "biuro",
+    "cenaNetto": 74.53,
+    "dostawca": "Hurtownia B",
+    "naStanie": 839
+  },
+  {
+    "kod": "IMP-0107",
+    "nazwa": "Segregator składany",
+    "kategoria": "podróż",
+    "cenaNetto": 98.55,
+    "dostawca": "Hurtownia D",
+    "naStanie": 76
+  },
+  {
+    "kod": "IMP-0108",
+    "nazwa": "Zeszyt bawełniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 187.63,
+    "dostawca": "Hurtownia E",
+    "naStanie": 368
+  },
+  {
+    "kod": "IMP-0109",
+    "nazwa": "Długopis biurowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 72.05,
+    "dostawca": "Hurtownia B",
+    "naStanie": 720
+  },
+  {
+    "kod": "IMP-0110",
+    "nazwa": "Kalendarz szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 224.73,
+    "dostawca": "Hurtownia H",
+    "naStanie": 403
+  },
+  {
+    "kod": "IMP-0111",
+    "nazwa": "Kubek drewniany",
+    "kategoria": "biuro",
+    "cenaNetto": 237.64,
+    "dostawca": "Hurtownia H",
+    "naStanie": 415
+  },
+  {
+    "kod": "IMP-0112",
+    "nazwa": "Termos drewniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 87.96,
+    "dostawca": "Hurtownia F",
+    "naStanie": 123
+  },
+  {
+    "kod": "IMP-0113",
+    "nazwa": "Kalendarz ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 188.43,
+    "dostawca": "Hurtownia G",
+    "naStanie": 122
+  },
+  {
+    "kod": "IMP-0114",
+    "nazwa": "Plecak ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 65.54,
+    "dostawca": "Hurtownia B",
+    "naStanie": 402
+  },
+  {
+    "kod": "IMP-0115",
+    "nazwa": "Organizer biurowy",
+    "kategoria": "biuro",
+    "cenaNetto": 92.1,
+    "dostawca": "Hurtownia G",
+    "naStanie": 773
+  },
+  {
+    "kod": "IMP-0116",
+    "nazwa": "Termos ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 28.12,
+    "dostawca": "Hurtownia E",
+    "naStanie": 650
+  },
+  {
+    "kod": "IMP-0117",
+    "nazwa": "Długopis szklany",
+    "kategoria": "podróż",
+    "cenaNetto": 110.75,
+    "dostawca": "Hurtownia F",
+    "naStanie": 194
+  },
+  {
+    "kod": "IMP-0118",
+    "nazwa": "Kalendarz lniany",
+    "kategoria": "biuro",
+    "cenaNetto": 203.55,
+    "dostawca": "Hurtownia G",
+    "naStanie": 896
+  },
+  {
+    "kod": "IMP-0119",
+    "nazwa": "Segregator podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 180.73,
+    "dostawca": "Hurtownia A",
+    "naStanie": 749
+  },
+  {
+    "kod": "IMP-0120",
+    "nazwa": "Organizer składany",
+    "kategoria": "prezenty",
+    "cenaNetto": 188.91,
+    "dostawca": "Hurtownia E",
+    "naStanie": 497
+  },
+  {
+    "kod": "IMP-0121",
+    "nazwa": "Kubek podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 45.18,
+    "dostawca": "Hurtownia G",
+    "naStanie": 351
+  },
+  {
+    "kod": "IMP-0122",
+    "nazwa": "Termos metalowy",
+    "kategoria": "podróż",
+    "cenaNetto": 185.54,
+    "dostawca": "Hurtownia E",
+    "naStanie": 415
+  },
+  {
+    "kod": "IMP-0123",
+    "nazwa": "Plecak metalowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 140.66,
+    "dostawca": "Hurtownia G",
+    "naStanie": 122
+  },
+  {
+    "kod": "IMP-0124",
+    "nazwa": "Długopis drewniany",
+    "kategoria": "biuro",
+    "cenaNetto": 54.34,
+    "dostawca": "Hurtownia H",
+    "naStanie": 563
+  },
+  {
+    "kod": "IMP-0125",
+    "nazwa": "Plecak składany",
+    "kategoria": "podróż",
+    "cenaNetto": 249.13,
+    "dostawca": "Hurtownia H",
+    "naStanie": 437
+  },
+  {
+    "kod": "IMP-0126",
+    "nazwa": "Długopis podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 63.29,
+    "dostawca": "Hurtownia C",
+    "naStanie": 350
+  },
+  {
+    "kod": "IMP-0127",
+    "nazwa": "Segregator bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 62.06,
+    "dostawca": "Hurtownia E",
+    "naStanie": 828
+  },
+  {
+    "kod": "IMP-0128",
+    "nazwa": "Zeszyt szklany",
+    "kategoria": "biuro",
+    "cenaNetto": 188.17,
+    "dostawca": "Hurtownia G",
+    "naStanie": 392
+  },
+  {
+    "kod": "IMP-0129",
+    "nazwa": "Organizer podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 96.09,
+    "dostawca": "Hurtownia F",
+    "naStanie": 770
+  },
+  {
+    "kod": "IMP-0130",
+    "nazwa": "Kubek składany",
+    "kategoria": "podróż",
+    "cenaNetto": 144.85,
+    "dostawca": "Hurtownia F",
+    "naStanie": 128
+  },
+  {
+    "kod": "IMP-0131",
+    "nazwa": "Segregator podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 25.87,
+    "dostawca": "Hurtownia D",
+    "naStanie": 393
+  },
+  {
+    "kod": "IMP-0132",
+    "nazwa": "Organizer składany",
+    "kategoria": "szkoła",
+    "cenaNetto": 238.62,
+    "dostawca": "Hurtownia A",
+    "naStanie": 130
+  },
+  {
+    "kod": "IMP-0133",
+    "nazwa": "Kubek lniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 242.17,
+    "dostawca": "Hurtownia H",
+    "naStanie": 0
+  },
+  {
+    "kod": "IMP-0134",
+    "nazwa": "Notes lniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 214.3,
+    "dostawca": "Hurtownia H",
+    "naStanie": 254
+  },
+  {
+    "kod": "IMP-0135",
+    "nazwa": "Notes szklany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 40.56,
+    "dostawca": "Hurtownia B",
+    "naStanie": 845
+  },
+  {
+    "kod": "IMP-0136",
+    "nazwa": "Piórnik bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 194.88,
+    "dostawca": "Hurtownia A",
+    "naStanie": 801
+  },
+  {
+    "kod": "IMP-0137",
+    "nazwa": "Długopis szklany",
+    "kategoria": "prezenty",
+    "cenaNetto": 230.22,
+    "dostawca": "Hurtownia E",
+    "naStanie": 131
+  },
+  {
+    "kod": "IMP-0138",
+    "nazwa": "Termos podróżny",
+    "kategoria": "szkoła",
+    "cenaNetto": 175.55,
+    "dostawca": "Hurtownia B",
+    "naStanie": 101
+  },
+  {
+    "kod": "IMP-0139",
+    "nazwa": "Notes metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 236.05,
+    "dostawca": "Hurtownia D",
+    "naStanie": 397
+  },
+  {
+    "kod": "IMP-0140",
+    "nazwa": "Termos szklany",
+    "kategoria": "prezenty",
+    "cenaNetto": 3.28,
+    "dostawca": "Hurtownia E",
+    "naStanie": 471
+  },
+  {
+    "kod": "IMP-0141",
+    "nazwa": "Termos skórzany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 120.4,
+    "dostawca": "Hurtownia D",
+    "naStanie": 560
+  },
+  {
+    "kod": "IMP-0142",
+    "nazwa": "Plecak ceramiczny",
+    "kategoria": "szkoła",
+    "cenaNetto": 177.05,
+    "dostawca": "Hurtownia E",
+    "naStanie": 56
+  },
+  {
+    "kod": "IMP-0143",
+    "nazwa": "Kubek szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 221.56,
+    "dostawca": "Hurtownia G",
+    "naStanie": 83
+  },
+  {
+    "kod": "IMP-0144",
+    "nazwa": "Termos szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 231.51,
+    "dostawca": "Hurtownia D",
+    "naStanie": 504
+  },
+  {
+    "kod": "IMP-0145",
+    "nazwa": "Kubek skórzany",
+    "kategoria": "szkoła",
+    "cenaNetto": 92.49,
+    "dostawca": "Hurtownia G",
+    "naStanie": 202
+  },
+  {
+    "kod": "IMP-0146",
+    "nazwa": "Kubek metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 19.66,
+    "dostawca": "Hurtownia H",
+    "naStanie": 205
+  },
+  {
+    "kod": "IMP-0147",
+    "nazwa": "Termos szklany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 117.88,
+    "dostawca": "Hurtownia E",
+    "naStanie": 778
+  },
+  {
+    "kod": "IMP-0148",
+    "nazwa": "Termos bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 125.45,
+    "dostawca": "Hurtownia C",
+    "naStanie": 228
+  },
+  {
+    "kod": "IMP-0149",
+    "nazwa": "Piórnik lniany",
+    "kategoria": "biuro",
+    "cenaNetto": 237.34,
+    "dostawca": "Hurtownia C",
+    "naStanie": 402
+  },
+  {
+    "kod": "IMP-0150",
+    "nazwa": "Kubek szklany",
+    "kategoria": "biuro",
+    "cenaNetto": 243.61,
+    "dostawca": "Hurtownia C",
+    "naStanie": 425
+  },
+  {
+    "kod": "IMP-0151",
+    "nazwa": "Kubek ceramiczny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 100.15,
+    "dostawca": "Hurtownia F",
+    "naStanie": 750
+  },
+  {
+    "kod": "IMP-0152",
+    "nazwa": "Notes bawełniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 84.32,
+    "dostawca": "Hurtownia C",
+    "naStanie": 668
+  },
+  {
+    "kod": "IMP-0153",
+    "nazwa": "Segregator składany",
+    "kategoria": "biuro",
+    "cenaNetto": 80.02,
+    "dostawca": "Hurtownia G",
+    "naStanie": 859
+  },
+  {
+    "kod": "IMP-0154",
+    "nazwa": "Kalendarz skórzany",
+    "kategoria": "szkoła",
+    "cenaNetto": 44.81,
+    "dostawca": "Hurtownia A",
+    "naStanie": 80
+  },
+  {
+    "kod": "IMP-0155",
+    "nazwa": "Termos bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 106.79,
+    "dostawca": "Hurtownia B",
+    "naStanie": 574
+  },
+  {
+    "kod": "IMP-0156",
+    "nazwa": "Plecak lniany",
+    "kategoria": "podróż",
+    "cenaNetto": 192.88,
+    "dostawca": "Hurtownia E",
+    "naStanie": 841
+  },
+  {
+    "kod": "IMP-0157",
+    "nazwa": "Organizer bawełniany",
+    "kategoria": "biuro",
+    "cenaNetto": 177.2,
+    "dostawca": "Hurtownia D",
+    "naStanie": 381
+  },
+  {
+    "kod": "IMP-0158",
+    "nazwa": "Segregator składany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 82.86,
+    "dostawca": "Hurtownia H",
+    "naStanie": 31
+  },
+  {
+    "kod": "IMP-0159",
+    "nazwa": "Organizer szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 13.04,
+    "dostawca": "Hurtownia A",
+    "naStanie": 475
+  },
+  {
+    "kod": "IMP-0160",
+    "nazwa": "Notes ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 51.15,
+    "dostawca": "Hurtownia B",
+    "naStanie": 620
+  },
+  {
+    "kod": "IMP-0161",
+    "nazwa": "Kalendarz skórzany",
+    "kategoria": "podróż",
+    "cenaNetto": 85.74,
+    "dostawca": "Hurtownia A",
+    "naStanie": 268
+  },
+  {
+    "kod": "IMP-0162",
+    "nazwa": "Kalendarz metalowy",
+    "kategoria": "podróż",
+    "cenaNetto": 3.93,
+    "dostawca": "Hurtownia B",
+    "naStanie": 24
+  },
+  {
+    "kod": "IMP-0163",
+    "nazwa": "Plecak bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 179.75,
+    "dostawca": "Hurtownia H",
+    "naStanie": 794
+  },
+  {
+    "kod": "IMP-0164",
+    "nazwa": "Organizer metalowy",
+    "kategoria": "szkoła",
+    "cenaNetto": 204.26,
+    "dostawca": "Hurtownia C",
+    "naStanie": 508
+  },
+  {
+    "kod": "IMP-0165",
+    "nazwa": "Długopis ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 206.22,
+    "dostawca": "Hurtownia C",
+    "naStanie": 621
+  },
+  {
+    "kod": "IMP-0166",
+    "nazwa": "Plecak skórzany",
+    "kategoria": "podróż",
+    "cenaNetto": 116.81,
+    "dostawca": "Hurtownia B",
+    "naStanie": 524
+  },
+  {
+    "kod": "IMP-0167",
+    "nazwa": "Plecak lniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 64.08,
+    "dostawca": "Hurtownia B",
+    "naStanie": 665
+  },
+  {
+    "kod": "IMP-0168",
+    "nazwa": "Kubek składany",
+    "kategoria": "prezenty",
+    "cenaNetto": 137.52,
+    "dostawca": "Hurtownia C",
+    "naStanie": 436
+  },
+  {
+    "kod": "IMP-0169",
+    "nazwa": "Notes bawełniany",
+    "kategoria": "podróż",
+    "cenaNetto": 157.28,
+    "dostawca": "Hurtownia D",
+    "naStanie": 98
+  },
+  {
+    "kod": "IMP-0170",
+    "nazwa": "Organizer składany",
+    "kategoria": "szkoła",
+    "cenaNetto": 45.78,
+    "dostawca": "Hurtownia C",
+    "naStanie": 426
+  },
+  {
+    "kod": "IMP-0171",
+    "nazwa": "Piórnik biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 187.75,
+    "dostawca": "Hurtownia B",
+    "naStanie": 798
+  },
+  {
+    "kod": "IMP-0172",
+    "nazwa": "Termos metalowy",
+    "kategoria": "podróż",
+    "cenaNetto": 143.02,
+    "dostawca": "Hurtownia F",
+    "naStanie": 260
+  },
+  {
+    "kod": "IMP-0173",
+    "nazwa": "Termos szklany",
+    "kategoria": "szkoła",
+    "cenaNetto": 64.11,
+    "dostawca": "Hurtownia D",
+    "naStanie": 241
+  },
+  {
+    "kod": "IMP-0174",
+    "nazwa": "Długopis metalowy",
+    "kategoria": "prezenty",
+    "cenaNetto": 49.5,
+    "dostawca": "Hurtownia B",
+    "naStanie": 405
+  },
+  {
+    "kod": "IMP-0175",
+    "nazwa": "Termos szklany",
+    "kategoria": "prezenty",
+    "cenaNetto": 133.0,
+    "dostawca": "Hurtownia B",
+    "naStanie": 669
+  },
+  {
+    "kod": "IMP-0176",
+    "nazwa": "Piórnik ceramiczny",
+    "kategoria": "biuro",
+    "cenaNetto": 4.11,
+    "dostawca": "Hurtownia D",
+    "naStanie": 860
+  },
+  {
+    "kod": "IMP-0177",
+    "nazwa": "Piórnik skórzany",
+    "kategoria": "biuro",
+    "cenaNetto": 219.59,
+    "dostawca": "Hurtownia D",
+    "naStanie": 122
+  },
+  {
+    "kod": "IMP-0178",
+    "nazwa": "Kubek szklany",
+    "kategoria": "prezenty",
+    "cenaNetto": 243.32,
+    "dostawca": "Hurtownia D",
+    "naStanie": 76
+  },
+  {
+    "kod": "IMP-0179",
+    "nazwa": "Kalendarz podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 113.93,
+    "dostawca": "Hurtownia E",
+    "naStanie": 793
+  },
+  {
+    "kod": "IMP-0180",
+    "nazwa": "Kubek bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 178.3,
+    "dostawca": "Hurtownia F",
+    "naStanie": 222
+  },
+  {
+    "kod": "IMP-0181",
+    "nazwa": "Kubek skórzany",
+    "kategoria": "podróż",
+    "cenaNetto": 37.92,
+    "dostawca": "Hurtownia D",
+    "naStanie": 261
+  },
+  {
+    "kod": "IMP-0182",
+    "nazwa": "Kubek biurowy",
+    "kategoria": "kuchnia",
+    "cenaNetto": 204.24,
+    "dostawca": "Hurtownia F",
+    "naStanie": 418
+  },
+  {
+    "kod": "IMP-0183",
+    "nazwa": "Kalendarz drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 80.11,
+    "dostawca": "Hurtownia D",
+    "naStanie": 32
+  },
+  {
+    "kod": "IMP-0184",
+    "nazwa": "Piórnik podróżny",
+    "kategoria": "szkoła",
+    "cenaNetto": 18.63,
+    "dostawca": "Hurtownia B",
+    "naStanie": 814
+  },
+  {
+    "kod": "IMP-0185",
+    "nazwa": "Organizer podróżny",
+    "kategoria": "kuchnia",
+    "cenaNetto": 160.88,
+    "dostawca": "Hurtownia B",
+    "naStanie": 668
+  },
+  {
+    "kod": "IMP-0186",
+    "nazwa": "Długopis lniany",
+    "kategoria": "podróż",
+    "cenaNetto": 104.22,
+    "dostawca": "Hurtownia E",
+    "naStanie": 683
+  },
+  {
+    "kod": "IMP-0187",
+    "nazwa": "Termos lniany",
+    "kategoria": "biuro",
+    "cenaNetto": 80.15,
+    "dostawca": "Hurtownia F",
+    "naStanie": 424
+  },
+  {
+    "kod": "IMP-0188",
+    "nazwa": "Organizer ceramiczny",
+    "kategoria": "podróż",
+    "cenaNetto": 162.19,
+    "dostawca": "Hurtownia G",
+    "naStanie": 745
+  },
+  {
+    "kod": "IMP-0189",
+    "nazwa": "Organizer szklany",
+    "kategoria": "biuro",
+    "cenaNetto": 110.24,
+    "dostawca": "Hurtownia C",
+    "naStanie": 433
+  },
+  {
+    "kod": "IMP-0190",
+    "nazwa": "Notes bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 145.72,
+    "dostawca": "Hurtownia F",
+    "naStanie": 471
+  },
+  {
+    "kod": "IMP-0191",
+    "nazwa": "Długopis drewniany",
+    "kategoria": "biuro",
+    "cenaNetto": 15.77,
+    "dostawca": "Hurtownia C",
+    "naStanie": 656
+  },
+  {
+    "kod": "IMP-0192",
+    "nazwa": "Organizer bawełniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 156.68,
+    "dostawca": "Hurtownia F",
+    "naStanie": 754
+  },
+  {
+    "kod": "IMP-0193",
+    "nazwa": "Segregator drewniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 88.94,
+    "dostawca": "Hurtownia C",
+    "naStanie": 533
+  },
+  {
+    "kod": "IMP-0194",
+    "nazwa": "Długopis bawełniany",
+    "kategoria": "biuro",
+    "cenaNetto": 97.78,
+    "dostawca": "Hurtownia D",
+    "naStanie": 308
+  },
+  {
+    "kod": "IMP-0195",
+    "nazwa": "Długopis ceramiczny",
+    "kategoria": "szkoła",
+    "cenaNetto": 80.69,
+    "dostawca": "Hurtownia G",
+    "naStanie": 88
+  },
+  {
+    "kod": "IMP-0196",
+    "nazwa": "Zeszyt drewniany",
+    "kategoria": "kuchnia",
+    "cenaNetto": 156.4,
+    "dostawca": "Hurtownia D",
+    "naStanie": 849
+  },
+  {
+    "kod": "IMP-0197",
+    "nazwa": "Piórnik drewniany",
+    "kategoria": "prezenty",
+    "cenaNetto": 56.88,
+    "dostawca": "Hurtownia G",
+    "naStanie": 530
+  },
+  {
+    "kod": "IMP-0198",
+    "nazwa": "Długopis lniany",
+    "kategoria": "podróż",
+    "cenaNetto": 33.4,
+    "dostawca": "Hurtownia D",
+    "naStanie": 742
+  },
+  {
+    "kod": "IMP-0199",
+    "nazwa": "Plecak ceramiczny",
+    "kategoria": "prezenty",
+    "cenaNetto": 211.09,
+    "dostawca": "Hurtownia A",
+    "naStanie": 683
+  },
+  {
+    "kod": "IMP-0200",
+    "nazwa": "Kalendarz bawełniany",
+    "kategoria": "szkoła",
+    "cenaNetto": 151.08,
+    "dostawca": "Hurtownia E",
+    "naStanie": 664
+  }
+]

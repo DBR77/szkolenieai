@@ -1,0 +1,11 @@
+{
+  "name": "sklep-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repozytorium pokazowe do szkolenia z pracy z agentami AI",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "node --test",
+    "db:push": "node scripts/db-push.js"
+  }
+}
